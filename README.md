@@ -5,7 +5,6 @@ o	StudentName – Varchar(20)
 o	DOB – Date
 o	Gender – Varchar(10)
 o	DepartmentID – Number(5) Add appropriate constraints such as PRIMARY KEY, UNIQUE, and NOT NULL.
-
-	Alter the Student table by adding the following columns:
+    Alter the Student table by adding the following columns:
 o	Email – Varchar(30)
 o	PhoneNumber – Number(10) Then display the modified table structure.
