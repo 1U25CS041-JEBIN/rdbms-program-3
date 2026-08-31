@@ -1,5 +1,5 @@
 
-2.	Create a Student table with the following fields:
+o	Create a Student table with the following fields: 
 o	StudentID – Number(5) – Primary Key
 o	StudentName – Varchar(20)
 o	DOB – Date
